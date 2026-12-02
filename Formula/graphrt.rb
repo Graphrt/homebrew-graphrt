@@ -8,22 +8,22 @@ class Graphrt < Formula
   on_macos do
     on_arm do
       url "https://github.com/Graphrt/graphrt/releases/download/v0.11.0/graphrt-aarch64-apple-darwin.tar.gz"
-      sha256 "6688d6dd95b36708a9bdb6a06ad7a52a16f2bf23173aa3c10c658e25be60a579"
+      sha256 "e6d21115e994c54ba6bdf9a2d640903a2f6215e8bdeac5bd6404a26d2cc0f200"
     end
     on_intel do
       url "https://github.com/Graphrt/graphrt/releases/download/v0.11.0/graphrt-x86_64-apple-darwin.tar.gz"
-      sha256 "27282402bc59baed3a7f8337d3a9f16dd4648423785d9df7f8a8c06f2930a063"
+      sha256 "7238ce4b8213d3b46fcbadf200d2f33912c87a86b022dd580d7e2a9c0ad31970"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Graphrt/graphrt/releases/download/v0.11.0/graphrt-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ecf942c97620e9278158ba1d80cfed1d211b189b2fd2763682ece208995cd295"
+      sha256 "af76471d04893169a595096cd8b4b7956203607f6b9e4094e9d8fbad82c0aeb5"
     end
     on_intel do
       url "https://github.com/Graphrt/graphrt/releases/download/v0.11.0/graphrt-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "39922af0036bbd3fc40df93790e152939d99d6ff1d26e64a035a7f88fd262451"
+      sha256 "13b30ca1624ffa4f7f053b6ccfcb85af5fceeb2e5cd9e18ee452005cc78c02f7"
     end
   end
 
