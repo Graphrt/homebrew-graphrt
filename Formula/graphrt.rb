@@ -8,11 +8,11 @@ class Graphrt < Formula
   on_macos do
     on_arm do
       url "https://github.com/Graphrt/graphrt/releases/download/v0.15.0/graphrt-aarch64-apple-darwin.tar.gz"
-      sha256 "c353d1583aa214fbe607e3d5b3dcc05013cd6883a595297b78a02be1253ebbc5"
+      sha256 "f79dd122849cfb1e5a6146f83034a4b874d144ba949af154c4a500812551e485"
     end
     on_intel do
       url "https://github.com/Graphrt/graphrt/releases/download/v0.15.0/graphrt-x86_64-apple-darwin.tar.gz"
-      sha256 "98c5fafae670924c55378aecebc428affbe3c92bf8748a468ebc8bb4723c3e7e"
+      sha256 "3211f23fc8953149729bc68fa65667e5241539f39dcab517759735058bdf95d8"
     end
   end
 
